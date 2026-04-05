@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Hemanth Sai Kosari — Machine Learning Engineer. Predictive modeling, computer vision, and scalable ML pipelines."
+    />
+    <title>Hemanth Sai Kosari — ML Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/ml-background.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="bg-ml" aria-hidden="true">
+      <div class="bg-ml-attention"></div>
+      <div class="bg-ml-attention-2"></div>
+      <div class="bg-ml-cv-grid"></div>
+      <div class="bg-ml-scan"></div>
+      <svg class="bg-ml-net" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" fill="none">
+        <g class="bg-ml-edges">
+          <!-- L1 → L2 -->
+          <line class="bg-ml-edge" x1="80" y1="120" x2="280" y2="100" />
+          <line class="bg-ml-edge" x1="80" y1="120" x2="280" y2="180" />
+          <line class="bg-ml-edge" x1="80" y1="220" x2="280" y2="180" />
+          <line class="bg-ml-edge" x1="80" y1="220" x2="280" y2="260" />
+          <line class="bg-ml-edge" x1="80" y1="220" x2="280" y2="340" />
+          <line class="bg-ml-edge" x1="80" y1="320" x2="280" y2="260" />
+          <line class="bg-ml-edge" x1="80" y1="320" x2="280" y2="340" />
+          <line class="bg-ml-edge" x1="80" y1="320" x2="280" y2="420" />
+          <line class="bg-ml-edge" x1="80" y1="420" x2="280" y2="340" />
+          <line class="bg-ml-edge" x1="80" y1="420" x2="280" y2="420" />
+          <line class="bg-ml-edge" x1="80" y1="420" x2="280" y2="500" />
+          <line class="bg-ml-edge" x1="80" y1="520" x2="280" y2="420" />
+          <line class="bg-ml-edge" x1="80" y1="520" x2="280" y2="500" />
+          <!-- L2 → L3 -->
+          <line class="bg-ml-edge" x1="280" y1="100" x2="480" y2="140" />
+          <line class="bg-ml-edge" x1="280" y1="100" x2="480" y2="240" />
+          <line class="bg-ml-edge" x1="280" y1="180" x2="480" y2="140" />
+          <line class="bg-ml-edge" x1="280" y1="180" x2="480" y2="240" />
+          <line class="bg-ml-edge" x1="280" y1="260" x2="480" y2="240" />
+          <line class="bg-ml-edge" x1="280" y1="260" x2="480" y2="340" />
+          <line class="bg-ml-edge" x1="280" y1="340" x2="480" y2="240" />
+          <line class="bg-ml-edge" x1="280" y1="340" x2="480" y2="340" />
+          <line class="bg-ml-edge" x1="280" y1="340" x2="480" y2="440" />
+          <line class="bg-ml-edge" x1="280" y1="420" x2="480" y2="340" />
+          <line class="bg-ml-edge" x1="280" y1="420" x2="480" y2="440" />
+          <line class="bg-ml-edge" x1="280" y1="500" x2="480" y2="440" />
+          <!-- L3 → L4 -->
+          <line class="bg-ml-edge" x1="480" y1="140" x2="680" y2="200" />
+          <line class="bg-ml-edge" x1="480" y1="140" x2="680" y2="300" />
+          <line class="bg-ml-edge" x1="480" y1="240" x2="680" y2="200" />
+          <line class="bg-ml-edge" x1="480" y1="240" x2="680" y2="300" />
+          <line class="bg-ml-edge" x1="480" y1="240" x2="680" y2="400" />
+          <line class="bg-ml-edge" x1="480" y1="340" x2="680" y2="300" />
+          <line class="bg-ml-edge" x1="480" y1="340" x2="680" y2="400" />
+          <line class="bg-ml-edge" x1="480" y1="440" x2="680" y2="400" />
+          <line class="bg-ml-edge" x1="480" y1="440" x2="680" y2="300" />
+        </g>
+        <g class="bg-ml-bbox" opacity="0.35">
+          <rect
+            x="500"
+            y="60"
+            width="210"
+            height="150"
+            rx="6"
+            fill="none"
+            stroke="rgba(99, 102, 241, 0.55)"
+            stroke-width="1.2"
+            stroke-dasharray="8 6"
+          />
+          <rect
+            x="90"
+            y="380"
+            width="260"
+            height="180"
+            rx="6"
+            fill="none"
+            stroke="rgba(13, 148, 136, 0.5)"
+            stroke-width="1.2"
+            stroke-dasharray="10 8"
+          />
+        </g>
+        <g class="bg-ml-nodes">
+          <g class="bg-ml-node" transform="translate(80 120)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(80 220)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(80 320)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(80 420)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(80 520)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(280 100)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(280 180)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(280 260)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(280 340)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(280 420)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(280 500)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(480 140)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(480 240)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(480 340)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(480 440)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(680 200)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(680 300)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+          <g class="bg-ml-node" transform="translate(680 400)">
+            <circle class="bg-ml-node-halo" cx="0" cy="0" r="9" />
+            <circle class="bg-ml-node-core" cx="0" cy="0" r="4" />
+          </g>
+        </g>
+      </svg>
+      <div class="bg-ml-fade"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">HSK<span class="logo-dot">.</span></a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open menu"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact" class="nav-cta">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <p class="hero-kicker">Machine learning engineer</p>
+            <!-- Row 1: name (left) | image (right) -->
+            <div class="hero-row">
+              <div class="hero-title-block">
+                <h1 id="hero-title" class="hero-title">
+                  <span class="hero-name">Hemanth Sai Kosari</span>
+                </h1>
+              </div>
+              <div class="hero-portrait">
+                <img
+                  src="images/portrait.png?v=1"
+                  width="400"
+                  height="400"
+                  alt="Hemanth Sai Kosari — machine learning engineer"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
+            </div>
+            <!-- Row 2: about -->
+            <div class="hero-about" aria-labelledby="hero-about-heading">
+              <h2 id="hero-about-heading" class="hero-about-heading">About</h2>
+              <div class="hero-intro">
+                <p>
+                  🚀 Machine Learning Engineer with a strong focus on LLMs, Computer Vision, and
+                  scalable ML systems.
+                </p>
+                <p>
+                  💡 Experienced in building end-to-end pipelines—from data processing and feature
+                  engineering to model optimization and deployment—with proven impact on real-world
+                  problems.
+                </p>
+                <p>
+                  ⚙️ Passionate about designing efficient, production-ready AI systems that combine
+                  performance with interpretability.
+                </p>
+              </div>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#experience">View experience</a>
+              <a class="btn btn-ghost" href="#contact">Get in touch</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience" aria-labelledby="experience-title">
+        <div class="container">
+          <header class="section-header">
+            <h2 id="experience-title" class="section-title">Experience</h2>
+            <p class="section-subtitle">Roles in ML engineering, computer vision, and data systems.</p>
+          </header>
+          <ol class="experience-list">
+            <li>
+              <article class="experience-card">
+                <header class="experience-card-head">
+                  <div class="experience-card-titles">
+                    <h3 class="experience-org">Coveur.ai</h3>
+                    <p class="experience-role">
+                      Machine Learning Co-op
+                      <span class="experience-note">Client: James River Insurance</span>
+                    </p>
+                  </div>
+                  <p class="experience-meta">
+                    <span class="experience-dates">Aug 2025 – Dec 2025</span>
+                    <span class="experience-loc">Houston, TX</span>
+                  </p>
+                </header>
+                <ul class="experience-bullets">
+                  <li>
+                    Built M&amp;C quote-and-bind ML classifiers by converting unstructured legacy
+                    insurance records into structured datasets.
+                  </li>
+                  <li>
+                    Standardized multi-source policy data, aligned schemas, and ran EDA in WSL to
+                    detect drift and data inconsistencies.
+                  </li>
+                  <li>
+                    Engineered feature pipelines with interaction terms and exhaustive encodings to
+                    generate model inputs.
+                  </li>
+                  <li>
+                    Ran automated hyperparameter search with Hyperopt and Optuna to maximize PR-AUC.
+                  </li>
+                  <li>
+                    Benchmarked XGBoost, CatBoost, and GPU-accelerated cuML with stratified CV across
+                    Recall, F1, and PR-AUC.
+                  </li>
+                  <li>
+                    Shipped training pipelines that improved Recall by 16% and PR-AUC by 11%,
+                    supporting production retraining.
+                  </li>
+                </ul>
+              </article>
+            </li>
+            <li>
+              <article class="experience-card">
+                <header class="experience-card-head">
+                  <div class="experience-card-titles">
+                    <h3 class="experience-org">Coveur.ai</h3>
+                    <p class="experience-role">AI Engineer Intern</p>
+                  </div>
+                  <p class="experience-meta">
+                    <span class="experience-dates">May 2025 – Aug 2025</span>
+                    <span class="experience-loc">Houston, TX</span>
+                  </p>
+                </header>
+                <ul class="experience-bullets">
+                  <li>
+                    Crawled DOI sites across all 50 U.S. states for surplus-lines tax rules and
+                    compliance statutes.
+                  </li>
+                  <li>
+                    Parsed and normalized HTML, Markdown, and PDFs into structured JSONL instruction
+                    sets for LLM tuning.
+                  </li>
+                  <li>
+                    Applied token-aware chunking, deduplication, and metadata tagging to stabilize
+                    context windows and training.
+                  </li>
+                  <li>
+                    Generated synthetic Q&amp;A with Azure AI and prompt conditioning to broaden
+                    regulatory coverage.
+                  </li>
+                  <li>
+                    Fine-tuned Qwen3-14B with 4-bit quantization and SFT for domain compliance QA.
+                  </li>
+                  <li>
+                    Improved numerical reasoning accuracy by 17% and response consistency by 21% on
+                    internal benchmarks.
+                  </li>
+                </ul>
+              </article>
+            </li>
+            <li>
+              <article class="experience-card">
+                <header class="experience-card-head">
+                  <div class="experience-card-titles">
+                    <h3 class="experience-org">Indian Institute of Technology</h3>
+                    <p class="experience-role">Software Engineer</p>
+                  </div>
+                  <p class="experience-meta">
+                    <span class="experience-dates">Apr 2023 – Jan 2024</span>
+                    <span class="experience-loc">Hyderabad, India</span>
+                  </p>
+                </header>
+                <ul class="experience-bullets">
+                  <li>
+                    Curated and annotated 12K+ indoor images, adding 10 novel classes to extend a
+                    COCO-style taxonomy.
+                  </li>
+                  <li>
+                    Trained and fine-tuned YOLOv7 detectors, reaching 92% mAP under challenging
+                    lighting and occlusion.
+                  </li>
+                  <li>
+                    Ran temporal error analysis, robustness tests, and latency profiling before
+                    deployment.
+                  </li>
+                </ul>
+              </article>
+            </li>
+            <li>
+              <article class="experience-card">
+                <header class="experience-card-head">
+                  <div class="experience-card-titles">
+                    <h3 class="experience-org">Anurag University</h3>
+                    <p class="experience-role">Computer Vision Research Assistant</p>
+                  </div>
+                  <p class="experience-meta">
+                    <span class="experience-dates">Sep 2022 – Dec 2022</span>
+                    <span class="experience-loc">Hyderabad, India</span>
+                  </p>
+                </header>
+                <ul class="experience-bullets">
+                  <li>
+                    Researched monocular and stereo depth using intensity gradients and calibrated
+                    disparity triangulation.
+                  </li>
+                  <li>
+                    Applied epipolar geometry and disparity optimization, achieving under 5% depth
+                    error on 10K+ indoor pairs.
+                  </li>
+                </ul>
+              </article>
+            </li>
+            <li>
+              <article class="experience-card">
+                <header class="experience-card-head">
+                  <div class="experience-card-titles">
+                    <h3 class="experience-org">TMI Network</h3>
+                    <p class="experience-role">Software Engineering Intern</p>
+                  </div>
+                  <p class="experience-meta">
+                    <span class="experience-dates">Sep 2022 – Dec 2022</span>
+                    <span class="experience-loc">Hyderabad, India</span>
+                  </p>
+                </header>
+                <ul class="experience-bullets">
+                  <li>
+                    Built a CNN-based ingestion and classification pipeline reaching 88% detection
+                    accuracy.
+                  </li>
+                  <li>
+                    Deployed with Docker and Kubernetes, cutting retrieval latency by 60% and saving
+                    80+ hours per week.
+                  </li>
+                </ul>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="projects" class="section work" aria-labelledby="projects-title">
+        <div class="container">
+          <header class="section-header">
+            <h2 id="projects-title" class="section-title">Projects</h2>
+            <p class="section-subtitle">
+              Insurance analytics, healthcare AI, computer vision, and interpretable ML.
+            </p>
+          </header>
+          <ul class="project-grid">
+            <li>
+              <article class="project-card">
+                <div class="project-card-media project-card-media--img" style="--accent: #22d3ee">
+                  <img
+                    src="images/pc-insurance-copilot.png?v=2"
+                    width="800"
+                    height="500"
+                    loading="lazy"
+                    decoding="async"
+                    alt="P&amp;C Insurance Copilot — shield badge for RAG and geospatial risk modeling"
+                  />
+                  <span class="project-card-tag">RAG · Geospatial · Insurance</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">P&amp;C Insurance Copilot with RAG and Geospatial Risk Modeling</h3>
+                  <ul class="project-card-bullets">
+                    <li>
+                      Built an end-to-end insurance risk modeling system using XGBoost to generate
+                      ZIP-level risk scores across 45K+ locations.
+                    </li>
+                    <li>
+                      Aggregated and processed 638K+ multi-source records, including FEMA, crime, and
+                      weather data, for geospatial risk analysis.
+                    </li>
+                    <li>
+                      Engineered normalized features by fusing heterogeneous geospatial signals to
+                      improve predictive modeling performance.
+                    </li>
+                    <li>
+                      Designed scalable data pipelines for risk scoring and preprocessing, ensuring
+                      consistent model performance across regions.
+                    </li>
+                    <li>
+                      Developed a RAG pipeline over 500+ policy documents to enable contextual
+                      insurance insights and semantic querying.
+                    </li>
+                    <li>
+                      Reduced manual underwriting and analysis effort by approximately 70% through
+                      automated insight extraction and decision support.
+                    </li>
+                  </ul>
+                  <ul class="project-card-tech">
+                    <li>Python</li>
+                    <li>XGBoost</li>
+                    <li>RAG</li>
+                    <li>Geospatial</li>
+                  </ul>
+                  <a
+                    class="project-card-link"
+                    href="https://github.com/hemanthsai126/Insurance-Copilot"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >View on GitHub</a
+                  >
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="project-card">
+                <div class="project-card-media project-card-media--img" style="--accent: #6366f1">
+                  <img
+                    src="images/insightframe.png?v=1"
+                    width="800"
+                    height="500"
+                    loading="lazy"
+                    decoding="async"
+                    alt="InsightFrame — explainable object detection with YOLOv8, CLIP, LLaVA, and Grad-CAM"
+                  />
+                  <span class="project-card-tag">Computer Vision · XAI</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">Explainable Object Detection</h3>
+                  <ul class="project-card-bullets">
+                    <li>
+                      Built an end-to-end framework for interpretable object detection by combining
+                      modern detection models with explainability and evaluation components.
+                    </li>
+                    <li>
+                      Integrated YOLOv8 for object localization and CLIP for visual–text alignment to
+                      validate detections against semantic class representations.
+                    </li>
+                    <li>
+                      Generated Grad-CAM heatmaps for saliency visualization and incorporated LLaVA
+                      to produce optional natural language explanations for predictions.
+                    </li>
+                    <li>
+                      Designed a multi-stage pipeline per detection including localization, similarity
+                      scoring, explainability, and quality assessment using alignment and faithfulness
+                      metrics.
+                    </li>
+                    <li>
+                      Developed a Streamlit-based web application for interactive visualization and
+                      analysis of detection results and explanations.
+                    </li>
+                    <li>
+                      Implemented CLI tools for batch processing, COCO-style evaluation, JSON export,
+                      and visualization to support scalable experimentation and demos.
+                    </li>
+                  </ul>
+                  <ul class="project-card-tech">
+                    <li>Python</li>
+                    <li>YOLOv8</li>
+                    <li>CLIP</li>
+                    <li>LLaVA</li>
+                    <li>Grad-CAM</li>
+                    <li>Streamlit</li>
+                  </ul>
+                  <a
+                    class="project-card-link"
+                    href="https://github.com/hemanthsai126/Explainable-Object-Detection"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >View on GitHub</a
+                  >
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="project-card">
+                <div class="project-card-media project-card-media--img" style="--accent: #0ea5e9">
+                  <img
+                    src="images/carelens.png?v=1"
+                    width="800"
+                    height="500"
+                    loading="lazy"
+                    decoding="async"
+                    alt="Health Risk Analyzer and Chat Assistant — Gemini, RAG, and medical insights"
+                  />
+                  <span class="project-card-tag">Healthcare · RAG · Gemini</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">Health Risk Analyzer &amp; Chat Assistant</h3>
+                  <ul class="project-card-bullets">
+                    <li>
+                      Built a full-stack Streamlit application that integrates structured health data
+                      (age, BMI, vitals, symptoms) with uploaded medical PDFs to generate personalized,
+                      document-aware insights.
+                    </li>
+                    <li>
+                      Leveraged Google Gemini 1.5 to produce structured health reports including vitals
+                      summary, key insights, recommendations, and risk categorization.
+                    </li>
+                    <li>
+                      Designed a RAG pipeline using MiniLM and SentenceTransformers for semantic
+                      retrieval and grounded question answering over medical records.
+                    </li>
+                    <li>
+                      Enabled contextual querying such as extracting historical health insights (e.g.,
+                      cholesterol trends) and implemented admin-level semantic search across user
+                      datasets.
+                    </li>
+                    <li>
+                      Evaluated system performance using BLEU-4 (~0.62), ROUGE-L (~0.71), Precision@K
+                      (~0.87), and achieved ~82% factual faithfulness through manual validation.
+                    </li>
+                    <li>
+                      Implemented clustering-based risk stratification (Low, Moderate, High), role-based
+                      patient and admin workflows, MongoDB for data storage, and Plotly dashboards for
+                      analytics and visualization.
+                    </li>
+                  </ul>
+                  <ul class="project-card-tech">
+                    <li>Python</li>
+                    <li>Streamlit</li>
+                    <li>MongoDB</li>
+                    <li>Gemini</li>
+                    <li>RAG</li>
+                    <li>SentenceTransformers</li>
+                    <li>Plotly</li>
+                  </ul>
+                  <a
+                    class="project-card-link"
+                    href="https://github.com/hemanthsai126/Health-Risk-Analyzer-Chat-Assistant"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >View on GitHub</a
+                  >
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="education" class="section education" aria-labelledby="education-title">
+        <div class="container">
+          <header class="section-header">
+            <h2 id="education-title" class="section-title">Education</h2>
+            <p class="section-subtitle">Formal training in AI, ML, and data-centric systems.</p>
+          </header>
+          <div class="education-list">
+            <article class="education-card">
+              <header class="education-card-head">
+                <div class="education-card-titles">
+                  <h3 class="education-school">San Jose State University</h3>
+                  <p class="education-degree">M.S. in Artificial Intelligence</p>
+                </div>
+                <p class="education-meta">
+                  <span class="education-dates">Aug 2024 – May 2026</span>
+                  <span class="education-loc">San Jose, CA</span>
+                </p>
+              </header>
+              <p class="education-coursework-title">Coursework</p>
+              <ul class="education-courses">
+                <li>Deep Learning</li>
+                <li>Computer Vision</li>
+                <li>Recommender Systems</li>
+                <li>Data Mining</li>
+                <li>NLP</li>
+                <li>Data Engineering</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills" aria-labelledby="skills-title">
+        <div class="container">
+          <header class="section-header">
+            <h2 id="skills-title" class="section-title">Skills &amp; tools</h2>
+            <p class="section-subtitle">Languages, frameworks, and infrastructure I use often.</p>
+          </header>
+          <ul class="skill-chips">
+            <li>Python</li>
+            <li>Java</li>
+            <li>C++</li>
+            <li>SQL</li>
+            <li>Go</li>
+            <li>TypeScript</li>
+            <li>PyTorch</li>
+            <li>TensorFlow / Keras</li>
+            <li>scikit-learn</li>
+            <li>XGBoost</li>
+            <li>Hugging Face</li>
+            <li>LLMs &amp; RAG</li>
+            <li>YOLO</li>
+            <li>CUDA</li>
+            <li>Databricks</li>
+            <li>Airflow</li>
+            <li>Docker</li>
+            <li>Kubernetes</li>
+            <li>AWS SageMaker</li>
+            <li>Azure ML</li>
+            <li>MLOps &amp; CI/CD</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact" aria-labelledby="contact-title">
+        <div class="container contact-inner">
+          <header class="section-header">
+            <h2 id="contact-title" class="section-title">Let’s talk</h2>
+            <p class="section-subtitle">
+              Open to ML engineering roles, internships, and collaborations. San Jose, CA.
+            </p>
+          </header>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:kosarihemanthsai@gmail.com">kosarihemanthsai@gmail.com</a>
+            <p class="contact-phone">
+              <a href="tel:+16695884569">669-588-4569</a>
+            </p>
+            <div class="contact-social">
+              <a href="https://github.com/HemanthSai126" rel="noopener noreferrer" target="_blank">GitHub</a>
+              <a href="https://www.linkedin.com/in/hemanthsai126/" rel="noopener noreferrer" target="_blank"
+                >LinkedIn</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">© <span id="year"></span> Hemanth Sai Kosari</p>
+        <button type="button" class="to-top" aria-label="Back to top">↑</button>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
